@@ -1,0 +1,62 @@
+[
+  {
+    "user_id": 1720800891,
+    "jami": 10,
+    "togri": 2,
+    "notogri": 8,
+    "fanlar": {
+      "ona_tili": {
+        "jami": 10,
+        "togri": 2
+      },
+      "matematika": {
+        "jami": 0,
+        "togri": 0
+      },
+      "tarix": {
+        "jami": 0,
+        "togri": 0
+      }
+    }
+  },
+  {
+    "user_id": 8345536380,
+    "jami": 4,
+    "togri": 2,
+    "notogri": 2,
+    "fanlar": {
+      "ona_tili": {
+        "jami": 0,
+        "togri": 0
+      },
+      "matematika": {
+        "jami": 4,
+        "togri": 2
+      },
+      "tarix": {
+        "jami": 0,
+        "togri": 0
+      }
+    }
+  },
+  {
+    "user_id": 5998891837,
+    "jami": 9,
+    "togri": 3,
+    "notogri": 6,
+    "fanlar": {
+      "ona_tili": {
+        "jami": 3,
+        "togri": 1
+      },
+      "matematika": {
+        "jami": 0,
+        "togri": 0
+      },
+      "tarix": {
+        "jami": 6,
+        "togri": 2
+      }
+    }
+  }
+]

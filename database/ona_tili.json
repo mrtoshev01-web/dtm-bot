@@ -1,0 +1,607 @@
+[
+  {
+    "id": 1,
+    "savol": "“Muhayyo” so‘ziga ma’nodosh bo‘lmagan so‘zni  belgilang.",
+    "variantlar": {
+      "A": "huzur",
+      "B": "tayyor",
+      "C": "shay",
+      "D": "taxt"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 2,
+    "savol": "To‘g‘ri yozilgan so‘zlar qatorini toping.",
+    "variantlar": {
+      "A": "isnod, daromad",
+      "B": "sanaot, manaviyat",
+      "C": "suxbat, tamon",
+      "D": "torovat, inshaot"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 3,
+    "savol": "Ajratib yoziladigan qo‘shma so‘zlar qatorini  toping.",
+    "variantlar": {
+      "A": "sotib//oldi, har//kuni",
+      "B": "bu//qadar, shifo//baxsh",
+      "C": "ko‘z//oynak, tok//qaychi",
+      "D": "jon//kuyar, borib//kelmoq"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 4,
+    "savol": "Qaysi gapda maza-ta’m bildiruvchi sifat  qatnashgan?",
+    "variantlar": {
+      "A": "Dori achchiq edi, bemor xohlamaygina uni qo‘liga oldi",
+      "B": "Past devorlar ustida ham lolaqizg‘aldoqlar ochilib qolgan edi",
+      "C": "Hovliga kirishimiz bilan rayhonlarning muattar hidi dimog‘imizga urildi",
+      "D": "O‘sha yili qattiq sovuq bo‘ldi, daraxtlar ham muzlab qoldi"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 5,
+    "savol": "Qaysi javobda miqdor-daraja ravishi  qatnashgan?",
+    "variantlar": {
+      "A": "Halima ta’tilda ham ko‘p o‘qishni kanda  qilmadi",
+      "B": "Keyin bozorga olib boribdi.",
+      "C": "Uzoqdan bir ayol kela boshlabdi.",
+      "D": "Bir kishi uni to‘xtovsiz chaqirib kelyapti."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 6,
+    "savol": "Vodoprovod yonidagi oshrayhondan bir shox sindirib olib, kaftiga urdi. Yoqimli hid dimog‘ini qitiqladi. Ushbu gapda ko‘chimning qaysi turi qo‘llangan?",
+    "variantlar": {
+      "A": "metafora",
+      "B": "metonimiya",
+      "C": "sinekdoxa",
+      "D": "kinoya"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 7,
+    "savol": "Qaysi gapda paronim bilan bog'liq xatolikka yo'l qo'yilgan?",
+    "variantlar": {
+      "A": "Shoir she'rlarida so'zni tambur torlaridek jaranglata olgan.",
+      "B": "Hirotning a'yonlari yangi podshoga yaxshi ko'rinish ilinjida edilar.",
+      "C": "Unga ekishga yaroqli yerlarning hisobini olish topshirilgan edi.",
+      "D": "Dushman turli hiyla bilan jangchilarning tinkasini quritmoqchi edi."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 8,
+    "savol": "Qaysi gapda son turkumiga mansub so`z qo`llangan?",
+    "variantlar": {
+      "A": "Birdan hamma yarim chelak suvni ichishga tirishdi",
+      "B": "Bir kuni Bo`girsoq futbol maydoniga tushib qolibdi.",
+      "C": "Biz tomonga bir-bir kelib turadi.",
+      "D": "Birda yaxshi, birda yomon kuning bor."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 9,
+    "savol": "Qaysi gapdagi  ko‘makchini kelishik qo‘shimchasi bilan almashtirish mumkin?",
+    "variantlar": {
+      "A": "U yerga  10-avtobus bilan boriladi.",
+      "B": "Otam singari shifokor bo‘lmoqchiman.",
+      "C": "Atrof suv quygan kabi jimjit  edi.",
+      "D": "U  qo‘shiqni  zavq bilan tingladi."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 10,
+    "savol": "Qaysi qatordagi so’zning boshi va oxiridagi undosh til oldi, jarangsiz, portlovchi undosh hisoblanadi?",
+    "variantlar": {
+      "A": "Toshkent",
+      "B": "daraxt",
+      "C": "do’stlik",
+      "D": "shaxmat"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 11,
+    "savol": "Men ikkoviga uchtadan hil-hil pishgan shaftoli berdim Mazkur gapda qatnashgan taqsim son haqidagi qaysi ma’lumot to‘g‘ri?",
+    "variantlar": {
+      "A": "Taqsim son asosi yopiq bo‘g‘indan iborat.",
+      "B": "Taqsim son tarkibida faqat jarangli undoshlar ishtirok etgan.",
+      "C": "Taqsim son imlosida bir unlining tushib qolishi kuzatiladi.",
+      "D": "Taqsim son qo‘shimchasi tarkibida lab undoshi ishtirok etgan."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 12,
+    "savol": "Qaysi javobda olmosh turkumiga oid o‘zaro ma’nodosh so‘zlar qatori berilgan?",
+    "variantlar": {
+      "A": "kimdir, birov, allakim",
+      "B": "hech kim, har bir, ana shu",
+      "C": "beg‘ubor, sof, musaffo",
+      "D": "picha, sal, ozgina"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 13,
+    "savol": "Qaysi so‘zlar ravish turkumiga mansub?",
+    "variantlar": {
+      "A": "ertalab, olg‘a",
+      "B": "beaql, mehmonxona",
+      "C": "do‘stona, to‘yona",
+      "D": "minglarcha, mardlarcha"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 14,
+    "savol": "Berilgan birliklarning qaysi birida ko‘chma ma’noli so‘z mavjud emas?",
+    "variantlar": {
+      "A": "tog‘ cho‘qqisi",
+      "B": "g‘orning og‘zi",
+      "C": "varrakning dumi",
+      "D": "daryo yoqasi"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 15,
+    "savol": "Qaysi qatorda bosh harflar imlosiga amal qilingan?",
+    "variantlar": {
+      "A": "O’zbekiston Milliy universiteti, Oliy Sud Raisi",
+      "B": "So’x tumani hokimligi, Jahon tinchlik kengashi",
+      "C": "Samarqand Chinni zavodi, Fanlar Akademiyasi",
+      "D": "Shimoliy Muz okeani, Misr Arab respublikasi"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 16,
+    "savol": "Berilgan qaysi gapda tushum kelishigi qo‘shimchasining noo‘rin qo‘llanishi uchraydi?",
+    "variantlar": {
+      "A": "Shuning uchun ham Xayriddin Sulton:\"Bobur insonlarni ichida eng rostgo‘yidir\",−deb yozgan edi.",
+      "B": "Ular ham meni Hind sari chorlaydirlar,mamlakatni obod qilishni o‘ylaydirlar.",
+      "C": "O‘n bir yoshidan so‘ng unga Ramazonhayitini ikki marta bir yerda kutib olishnasib etmagan.",
+      "D": "Boburning betakror shaxsiyati butun dunyo ahlini qiziqtirib kelgan."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 17,
+    "savol": "Qaysi gapda metafora usulida ma’no ko'chishi uchramaydi?",
+    "variantlar": {
+      "A": "Chanqab ketganimdan men ham bir kosani simirdim.",
+      "B": "Yigitlar  oltin davr  —  talabalik yillari haqida suhbatiashib o'tirishardi.",
+      "C": "Yigitning uylanayotganini eshitgan qizning qalbi yaralandi.",
+      "D": "Tun o‘z o'rnini tongga  bo'shatib berdi."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 18,
+    "savol": "Imloviy jihatdan to‘g‘ri yozilgan so‘zlar qatorini aniqlang.",
+    "variantlar": {
+      "A": "uddaburon, maddoh",
+      "B": "me’mor, be’mor",
+      "C": "muayyan, layyoqat",
+      "D": "marotaba, faravon"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 19,
+    "savol": "Orttirma darajadagi yasama sifat qo‘llangan gapni aniqlang.",
+    "variantlar": {
+      "A": "Ular uchun eng bexatar yo‘l Toshkent edi.",
+      "B": "Insonning hayot yo‘li g‘oyat murakkab.",
+      "C": "Hamma yoq top-toza.",
+      "D": "Ko‘m-ko‘k osmonda suzib yurgan paxtadek yumshoq bulutlar yonayotgandek lovullardi."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 20,
+    "savol": "Qaysi gapdagi ko‘p nuqta o‘rnida  qaysar so‘zini  qo‘llash uslubiy jihatdan to‘g‘ri emas?",
+    "variantlar": {
+      "A": "O‘rtoqlariga .............so‘z aytgan Ilhomjondan hamma xafa bo‘lgan edi.",
+      "B": "Bu ............ yigitni so‘zidan qaytarish mushkul edi.",
+      "C": "Uning............... fe’l-atvorini bilganimiz uchun indamay qo‘ya qoldik",
+      "D": "..............daryo qirg‘oqdan toshib chiqquday bo‘lar edi."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 21,
+    "savol": "Makon-zamon sifatlari berilgan javobni aniqlang.",
+    "variantlar": {
+      "A": "yozgi, kuzgi, kechki",
+      "B": "xursand, quvnoq, g’amgin",
+      "C": "uzun, qisqa, keng, baland",
+      "D": "kamtar, sho’x, xushfe’l"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 22,
+    "savol": "Qaysi javobda holat ravishlari berilgan?",
+    "variantlar": {
+      "A": "arang, mardlarcha, jim",
+      "B": "yugurib, harsillab, shoshib",
+      "C": "dir-dir, kuyinib, yumshoq",
+      "D": "olg‘a, qiynalib, ko‘p"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 23,
+    "savol": "Qaysi javobda so‘roq olmoshi qatnashgan?",
+    "variantlar": {
+      "A": "Toshkentning qayeriga qaramang, hashamatli binolar qad rostlamoqda",
+      "B": "Tong otmoqda. Qishloq allaqachon uyg‘ongan.",
+      "C": "Quruq gapning o‘zi hech qachon lo‘nda dalil bo‘la olmaydi.",
+      "D": "Nazira opa yuzlarida qandaydir tabassum bilan qutini tita boshladi."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 24,
+    "savol": "Ichiga chiroq yoqsa yorimaydigan iborasining ma’nosi to`g`ri ko`rsatilgan javobni belgilang.",
+    "variantlar": {
+      "A": "xafa",
+      "B": "lallaygan",
+      "C": "qo`rqoq",
+      "D": "qorong`i"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 25,
+    "savol": "Qaysi gapda imloviy xatoga yo‘l qo‘yilmagan?",
+    "variantlar": {
+      "A": "Vatan  ravnaqi  yo‘lida  g‘ayrat  bilan  mehnat  qilayotgan yurtdoshlarimizni olqishlaylik.",
+      "B": "Ma’suliyatli  topshiriq  ko‘pincha  shu  bo‘linmaga  topshirilar edi.",
+      "C": "Yurtimizda  yildan-yilga  iste’dodli  yoshlar  safi  kengayib bormoqda.",
+      "D": "O‘zbekiston  Respublikasida  9-may  xotira  va  qadrlash  kuni deb e’lon qilingan."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 26,
+    "savol": "Sinekdoxa usuli bilan ma’no ko'chishi qaysi javobda uchraydi?",
+    "variantlar": {
+      "A": "Kitob ko’rmagan kalla  -  giyoh unmagan dala.",
+      "B": "Bizning maktab ham ushbu tanlovda qatnashadi.",
+      "C": "Hayot ummonida bir-birin bilmay, Shunday, biz to’qnashib qoldik daf’atan.",
+      "D": "Butun xalqni bir bayroq ostida birlashtirish oson ish emas."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 27,
+    "savol": "Quyidagi qaysi maqolda antonim so’zlar ishtirok etmagan?",
+    "variantlar": {
+      "A": "Holvani hokim yer, kaltakni yetim yer.",
+      "B": "Bolali uy - bozor, bolasiz uy - mozor.",
+      "C": "Bor maqtansa topilur, yo‘q maqtansa chopilur.",
+      "D": "Birlashgan daryo bo‘lur, tarqalgan irmoq bo‘lur."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 28,
+    "savol": "Imloviy  jihatdan  to‘g‘ri  yozilgan  so‘zlar  qatorini  aniqlang.",
+    "variantlar": {
+      "A": "taqiqlamoq, xayol, qat’i nazar",
+      "B": "mutaxasis, qutulmoq, tomosha",
+      "C": "muolija, mobodo, tamoman",
+      "D": "asqotmoq, o‘g‘irlamoq, ta’ma qilmoq"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 29,
+    "savol": "Berilgan qaysi gapdagi ko‘p nuqta o‘rnida    -dan qo‘shimchasini ham,-ni qo‘shimchasini ham qo‘llash mumkin?",
+    "variantlar": {
+      "A": "Nodirjon ovqat... tez-tez yedi-yu, ishlarini bitirish uchun ishxonasi tomon otlandi.",
+      "B": "Bu hunar bilan bolaligi... shugu‘llangan yigit hozir dongdor ustaga aylangan.",
+      "C": "Tanlovda quyidagi yo‘nalishlar... nazarda  tutuvchi ijtimoiy ahamiyatga molik loyihalar qabul qilinadi.",
+      "D": "Bu gap... xabardor bo‘lgan odamlar endi unga ta’na qilishlari mumkinligini o‘ylab yuragi siqilib ketdi."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 30,
+    "savol": "Qaysi javobda sifatning faqat bir ma’no turi qo‘llangan?",
+    "variantlar": {
+      "A": "Tilimiz dag‘alroq, lekin juda boy, unda ohori to‘kilmagan ertak, doston va qo‘shiqlar ko‘p.",
+      "B": "Kech kuz bo‘lsa ham, havo ochiq, quyosh charaqlab turardi. Atrof oq, sariq, yashil yaproqlar bilan yanada chiroyli ko‘rinardi.",
+      "C": "Qizning oqish yuzlarida ajib bir qizillik paydo bo‘ldi.",
+      "D": "Men ularning bittasidan oppoq qo‘ziqorin,  yana bittasidan barra bodring so‘ragan bo‘lardim."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 31,
+    "savol": "Qaysi javobdagi barcha so‘zlar to‘g‘ri yozilgan?",
+    "variantlar": {
+      "A": "taalluqli, navbat, tamom",
+      "B": "taasurot, tamon, badiiy",
+      "C": "manfaat, tomom, badiy",
+      "D": "taaluqli, tomon, tarih"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 32,
+    "savol": "Mamlakat...(l)  kichik  bir qismi  bo‘lgan oila...(2)  tinchligi...(3)  asraylik. Mazkur gapda raqamlar bilan belgilangan ko‘p nuqtalar o‘rnida adabiy til me’yorlariga  ko‘ra qaysi kelishik qo‘shimchalari qo‘llaniladi?",
+    "variantlar": {
+      "A": "1, 2 - qaratqich kelishigi;  3 - tushum kelishigi",
+      "B": "1, 3 - tushum kelishigi;  2 - qaratqich kelishigi",
+      "C": "1,  2 - tushum kelishigi;  3 - qaratqich kelishigi",
+      "D": "1  - qaratqich kelishigi;  2,  3 - tushum  kelishigi"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 33,
+    "savol": "Qaysi javobda ajratib yoziladigan so‘zlar  berilgan?",
+    "variantlar": {
+      "A": "shirindan//shirin, har//vaqt",
+      "B": "izzat//talab, Yangi//yo‘l",
+      "C": "qo‘l//qop, xush//manzara",
+      "D": "omma//bop, qo‘zi//qorin"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 34,
+    "savol": "Qaysi gapda birgalikda bajarilgan harakat-holat ifodalangan?",
+    "variantlar": {
+      "A": "Bir burchakda katta stol atrofida yoshlar o’tirib gazeta, jurnal va kitob o’qishadi.",
+      "B": "U avval malikalar-u nabiralarini Samarqandga jo’natdi.",
+      "C": "Bugun qarmog’imga birorta ham baliq ilinmadi.",
+      "D": "Hozirgi kunda milliy xalq hunarmandchiligiga katta e’tibor berilmoqda."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 35,
+    "savol": "Qaysi gapda bilan ko‘makchisi o‘zi bog‘lanib kelgan so‘zga\"birgalik\", \"hamkorlik\" ma’nolarini yuklagan?",
+    "variantlar": {
+      "A": "Hovlida oppoq gilamdek to‘shalib yotgan qorni ukalarim bilan birpasda kurab qo‘ydik.",
+      "B": "Qiz allaqanday qo‘shiqni past ovozda, ammo zavq bilan kuylardi.",
+      "C": "Chol ko‘cha eshikni qo‘lidagi hassasi bilan turtib ochdi.",
+      "D": "Nafisa yozi bilan qishloqdagi buvisinikida yurdi-yu, uylariga kuzda qaytdi."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 36,
+    "savol": "Ko’rsatish  olmoshi  qatnashgan  javobni  toping?",
+    "variantlar": {
+      "A": "Mana  menman,  u  isyonning  o’lmas  avlodi.",
+      "B": "Hamma  barobar  qalqib  o’tib  ketguncha ta’zimda bo’ldi.",
+      "C": "Shirinsiz, mehribon xola yana uning yelkasidan  qoqib xayrlashdi.",
+      "D": "Biz  barchamiz  ajdodlarimiz  ananasiga sodiqmiz."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 37,
+    "savol": "Nisbiy sifat ishtirok etgan gapni toping.",
+    "variantlar": {
+      "A": "Yozgi ishlarni barvaqt tugalladik.",
+      "B": "Odobli bolalar kattalarni hurmat qiladilar.",
+      "C": "Yaxshi o’quvchi yaxshi o’qiydi.",
+      "D": "Men o’zimga ko’kish galstuk sotib oldim."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 38,
+    "savol": ".Kasr son qatnashgan gapni toping.",
+    "variantlar": {
+      "A": "Bolalar eshaklarga yem berib,  o’zlari ham oz-ozdan non yeb olishguncha yarim soat vaqt o’tdi.",
+      "B": "Azim har yelkasiga to’rttadan odam o’tiradigan yigit bo’libdi.",
+      "C": "Sizlar mana shu to’qqizta xivichni birga qo’shib sindirib ko’ringlar-chi!",
+      "D": "Bekatda o’ntacha odam avtobus kutib turardi"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 39,
+    "savol": "Metafora usulida ma’no ko‘chishi mavjud gapni toping.",
+    "variantlar": {
+      "A": "Zebining qish ichi siqilib, zanglab chiqqan ko‘ngli bahorning iliq hovuri bilan ochila tushgan.",
+      "B": "Olti so‘mini yubor, uchi yoningda qolsin.",
+      "C": "Ikki juft ko‘z bir-biriga tikilib qoldi.",
+      "D": "Navoiyni qo‘limga oldim."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 40,
+    "savol": "Qaysi gapda paronim bilan bog‘liq xatolik mavjud?",
+    "variantlar": {
+      "A": "Mevasini ko‘tarolmagan olma shohi qarsillab sinib tushdi.",
+      "B": "Yo‘l yoqasidagi azim yong‘oqlar, sizlar ham yaxshi qoling.",
+      "C": "Bu kasallikning davosini topish uchun olimlar astoydil izlanishmoqda.",
+      "D": "Xalqimiz uchun o‘sha davrlarda e’tiqod, islom kabi tushunchalar butunlay yot edi."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 41,
+    "savol": "Imloviy jihatdan xato yozilgan so‘zlarni toping.",
+    "variantlar": {
+      "A": "muattar, mussafo",
+      "B": "dilozor, alomot",
+      "C": "maraka, tabiyat",
+      "D": "xayol, huquq"
+    },
+    "togri": "C"
+  },
+  {
+    "id": 42,
+    "savol": "Qaysi javobda ajratib yoziladigan so‘zlar berilgan?",
+    "variantlar": {
+      "A": "umum//jahon, qo‘zi//qorin",
+      "B": "Markaziy //Osiyo, Yangi//yo‘l",
+      "C": "havo//rang, qip//qizil",
+      "D": "jiqqa//ho’l, qizil//rang"
+    },
+    "togri": "D"
+  },
+  {
+    "id": 43,
+    "savol": "Narigi tomonda taraq-turuq boshlandi // quruvchilar ishga tushdilar. // Belgisi o’rnida qaysi tinish belgisi ishlatilishi kerak?",
+    "variantlar": {
+      "A": "tire",
+      "B": "vergul",
+      "C": "ikki nuqta",
+      "D": "nuqtali vergul"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 44,
+    "savol": "Mashrab va bu shoirning asarlari bir-biriga hamohang edi. Berilgan gapda tobe bog’lanishlar miqdori nechta?",
+    "variantlar": {
+      "A": "7 ta",
+      "B": "6 ta",
+      "C": "5 ta",
+      "D": "4 ta"
+    },
+    "togri": "C"
+  },
+  {
+    "id": 45,
+    "savol": "Yasama sifatlar qatorini toping.",
+    "variantlar": {
+      "A": "giyohlarni, bog‘bon, ajratildi",
+      "B": "adolatli, kulrang, mevazor",
+      "C": "dorishunos, mehnatkash, ziyoli",
+      "D": "ibratli, ko'ngilchan, mevali"
+    },
+    "togri": "D"
+  },
+  {
+    "id": 46,
+    "savol": "Uzoq umr ko'ray desang, Yuzda yurma, yuzga kir. Ushbu qo‘shiq matnida qanday ma’noko’chishi mavjud?",
+    "variantlar": {
+      "A": "metafora",
+      "B": "metonimiya",
+      "C": "sinekdoxa",
+      "D": "vazifadoshlik"
+    },
+    "togri": "B"
+  },
+  {
+    "id": 47,
+    "savol": "Chol labini tishlagancha o‘ylanib qoldi.",
+    "variantlar": {
+      "A": "aniq nisbat",
+      "B": "majhul nisbat",
+      "C": "o‘zlik nisbat",
+      "D": "birgalik nisbat"
+    },
+    "togri": "C"
+  },
+  {
+    "id": 48,
+    "savol": "Qaysi gapda noto‘g‘ri yozilgan so‘zqo‘llangan?",
+    "variantlar": {
+      "A": "Zulxumor bozordan kech qolib kelayapti.",
+      "B": "Erkin yettiga yetdi.",
+      "C": "Tursun tomda tursin.",
+      "D": "Boshliqlar bu mushkul muammoni yechishdi."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 49,
+    "savol": "Ergashgan qo’shma gap berilgan qatorni toping.",
+    "variantlar": {
+      "A": "Bir kishining bir necha o‘g‘illari bo‘lib, ular tez-tez o‘zaro nizo qilib turishardi.",
+      "B": "Mutafakkir so‘zining o‘zagi ham fikrdir, lekin har bir fikr yurita oladigan kishiga nisbatanmutafakkir so‘zini qo‘llab bo‘lmaydi.",
+      "C": "O‘zingga do‘st tanla, chunki bir o‘zing baxtli bo‘lolmaysan.",
+      "D": "Adab kichkinalar mehrini ulug‘lar ko‘ngliga soladi va u mehr kattalar ko‘nglida abadiy qoladi."
+    },
+    "togri": "C"
+  },
+  {
+    "id": 50,
+    "savol": "E’tibor bering// Navoiy she’riyat olamiga kirishi bilanoq asarlarini o‘z ona tilida yoza boshlagan.Ushbu gapda // belgisi o‘rniga qanday tinish belgisi ishlatilishi lozim?",
+    "variantlar": {
+      "A": "vergul",
+      "B": "nuqtali vergul",
+      "C": "ikki nuqta",
+      "D": "tire"
+    },
+    "togri": "C"
+  },
+  {
+    "id": 51,
+    "savol": "Oltin uzuk, tilla uzuk birikmasida ostiga chizilgan so’zlarning turkumini aniqlang.",
+    "variantlar": {
+      "A": "sifat",
+      "B": "ravish",
+      "C": "ot",
+      "D": "aniqlovchi"
+    },
+    "togri": "C"
+  },
+  {
+    "id": 52,
+    "savol": "Quyidagi qaysi javobda ibora ishtirok etgan",
+    "variantlar": {
+      "A": "Bu yuklar hozircha omborning ichiga sig’maydi",
+      "B": "Shu kunlarda Feruzaning sevinchi ichiga sig’maydi",
+      "C": "Semiz qo’y go’shti o’z yog’ida qovrildi",
+      "D": "Boshog’riqni ko’paytirmaslikni qattiq ta’kidladi"
+    },
+    "togri": "B"
+  },
+  {
+    "id": 53,
+    "savol": "Uslubiy betaraf so’z berilgan javobni aniqlang",
+    "variantlar": {
+      "A": "manzirat qilmoq",
+      "B": "tabassum qilmoq",
+      "C": "kulmoq",
+      "D": "armug’on"
+    },
+    "togri": "C"
+  },
+  {
+    "id": 54,
+    "savol": "Dardimni bir kishi tinglamadi.",
+    "variantlar": {
+      "A": "gumon olmoshi",
+      "B": "belgilasholmoshi",
+      "C": "bo’lishsizlik olmoshi",
+      "D": "ushbu gapda olmosh ishtirok etmagan"
+    },
+    "togri": "C"
+  },
+  {
+    "id": 55,
+    "savol": "Qani, ichkariga marhamat qilsinlar.Ushbu gapdagi ostiga chizilgan so’zning turkumini aniqlang",
+    "variantlar": {
+      "A": "undov so’z",
+      "B": "so’roq olmoshi",
+      "C": "undalma",
+      "D": "sifat"
+    },
+    "togri": "A"
+  }
+]

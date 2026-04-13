@@ -1,0 +1,607 @@
+[
+  {
+    "id": 1000,
+    "savol": "Ilk paleolitning oxiriga kelib ………..",
+    "variantlar": {
+      "A": "Buyuk muzlik davri boshlandi",
+      "B": "suniy olov kashf etildi",
+      "C": "o’q yoy kashf etildi",
+      "D": "patriarxat davrga o’tildi"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1001,
+    "savol": "Buxoro xonligida qaysi lavozimidagi shaxs fuqarolarning arizalarini qabul qilgan?",
+    "variantlar": {
+      "A": "Dodxox",
+      "B": "Ko’kaldosh",
+      "C": "Muhtasib",
+      "D": "Shayhulislom"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1002,
+    "savol": "8-9 yashar Neandertal bola qayerdan topilgan?",
+    "variantlar": {
+      "A": "Teshiktosh g’oridan",
+      "B": "Kromonyon g’oridan",
+      "C": "Yava orolidan",
+      "D": "Zinj vodiysidan"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1003,
+    "savol": "Mo’g’ullar istilosi davrida qaysi shaxar 7 oy qamal qilingan?",
+    "variantlar": {
+      "A": "Urganch",
+      "B": "Samarqand",
+      "C": "Buxoro",
+      "D": "Xo’jand"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1004,
+    "savol": "O’guzlar davlati poytaxtini aniqlang.",
+    "variantlar": {
+      "A": "Yangikent",
+      "B": "Suyob",
+      "C": "Balx",
+      "D": "Navkat"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1005,
+    "savol": "Ilk o’rta asrlarda nasroniylik markazi qaysi shaxar edi?",
+    "variantlar": {
+      "A": "Urgut",
+      "B": "Xo’jand",
+      "C": "Buxoro",
+      "D": "Poykand"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1006,
+    "savol": "Bronza davri manzilgohlari to’g’ri berilgan javobni aniqlang.",
+    "variantlar": {
+      "A": "Soppollitepa, Zamonbobo, Jarqo’ton",
+      "B": "Ko’lbuloq, Seleng’ur",
+      "C": "Teshiktosh",
+      "D": "Obishir, Qo’shilish, Machay"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1007,
+    "savol": "Otliq yer egaligi qaysi davlatda uchraydi?",
+    "variantlar": {
+      "A": "Xiva xonligida",
+      "B": "Buxoro xonligida",
+      "C": "Temuriylarda",
+      "D": "Qo’qon xonligida"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1008,
+    "savol": "Arab mualliflari Ibn Xavqal va Ishtaxriylarning malumotiga ko’ra ilk o’rta asrlarda Binkatning nechta darvozasi  bo’lgan.",
+    "variantlar": {
+      "A": "22",
+      "B": "12",
+      "C": "6",
+      "D": "8"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1009,
+    "savol": "Somoniylar davlati qaysi sulola tomonidan tugatilgan?",
+    "variantlar": {
+      "A": "Qoraxoniylar",
+      "B": "Qoraxitoylar",
+      "C": "G’aznaviylar",
+      "D": "Arablar"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1010,
+    "savol": "Dashti Qipchoqni sharqiy va g’arbiy qismlarga ajratib turuvchi daryo nomini aniqlang.",
+    "variantlar": {
+      "A": "Ural daryosi",
+      "B": "Volga daryosi",
+      "C": "Don daryosi",
+      "D": "Amudaryo"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1011,
+    "savol": "1512-yilda Shayboniylar ikkinchi marta Movaraunnaxrni egallagach viloyatlarni qayta taqsimlash vazifasi kimga topshirildi?",
+    "variantlar": {
+      "A": "Jonibek Sulton",
+      "B": "Abdullaxon II",
+      "C": "Ubaydullaxon",
+      "D": "Maxmud Sulton"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1012,
+    "savol": "Xiva xukumdori Abulg’oziy baxodirxon o’zining qaysi asari bilan tarixda nom qoldirgan?",
+    "variantlar": {
+      "A": "Shajarayi turk",
+      "B": "Dastur ul amal",
+      "C": "Tarixi arba ulus",
+      "D": "Firdavs ul iqbol"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1013,
+    "savol": "Qaysi qo’zg’alon mo’g’ullar jabr zulmiga qarshi ko’tarilgan?",
+    "variantlar": {
+      "A": "Mahmud Tarobiy boshchiligidagi qo’zg’alon",
+      "B": "Muqanna boshchiligidagi qo’zg’alon",
+      "C": "Oydo’stbiy boshchiligidagi qo’zg’alon",
+      "D": "Abruy boshchiligidagi qo’zg’alon"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1014,
+    "savol": "“Aleksandrning harbiy yurishlari” asari muallifi kim?",
+    "variantlar": {
+      "A": "Arrian",
+      "B": "Geradot",
+      "C": "Poliyen",
+      "D": "Strabon"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1015,
+    "savol": "1997-yil qaysi davlatning 2500 yilligi nishonlangan?",
+    "variantlar": {
+      "A": "Xiva",
+      "B": "Nukus",
+      "C": "Xorazm",
+      "D": "Farg’ona"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1016,
+    "savol": "Qaysi davlat 1141- yilda butunlay barxam topgan?",
+    "variantlar": {
+      "A": "Qoraxoniylar",
+      "B": "Somoniylar",
+      "C": "G’aznaviylar",
+      "D": "Temuriylar"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1017,
+    "savol": "Ashtarxoniylar sulolasi qaysi davlatda xukumronlik qilgan?",
+    "variantlar": {
+      "A": "Buxoro xonligida",
+      "B": "Qo’qon xonligida",
+      "C": "Xiva xonligida",
+      "D": "Buxoro amirligida"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1018,
+    "savol": "“Xudoga tavakkal qilib Badaxshomot va Kobulga yuzlandilar” Bobur haqidagi ushbu so’zlar qaysi asardan olingan?",
+    "variantlar": {
+      "A": "“Humoyunnoma”",
+      "B": "“Boburnoma”",
+      "C": "“Mubayyin”",
+      "D": "“Turkiy Devon”"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1019,
+    "savol": "Kimning fikricha, shariatsiz tariqat, tariqatsiz ma’rifat, ma’rifatsiz haqiqat bo’la olmaydi?",
+    "variantlar": {
+      "A": "Ahmad Yassaviy.",
+      "B": "Bahouddin Naqshband.",
+      "C": "Najmiddin Kubro.",
+      "D": "Abduxoliq G’ijduvoniy."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1020,
+    "savol": "Raim qal’asi qachon qurildi?",
+    "variantlar": {
+      "A": "1847-yil",
+      "B": "1840-yil",
+      "C": "1845-yil",
+      "D": "1837-yil"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1021,
+    "savol": "Amir Temur taxtga o‘tirgach, qaysi davlatning barcha yerlariga o‘zini voris deb bildi?",
+    "variantlar": {
+      "A": "Oltin O’rda",
+      "B": "Oq O’rda",
+      "C": "Chig‘atoy ulusi",
+      "D": "Turkiya"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1022,
+    "savol": "Islom Karimov tashabbusi va rahnomaligida qaysi shaharlarning markaziy maydonlarida Amir Temurga haykal o‘rnatildi?",
+    "variantlar": {
+      "A": "Toshkent,  Samarqand, Shahrisabz",
+      "B": "Toshkent,  Buxoro, Shahrisabz",
+      "C": "Qo’qon,  Samarqand, Shahrisabz",
+      "D": "Toshkent,  Samarqand, Xo’jand"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1023,
+    "savol": "Milodiy I asrda Xorazmda ishlab chiqilgan taqvimdan nechanchi asrgacha foydalanishgan?",
+    "variantlar": {
+      "A": "VIII",
+      "B": "XIX",
+      "C": "V",
+      "D": "VI"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1024,
+    "savol": "Aleksandrning sharqqa yurishi necha yil davom etgan/",
+    "variantlar": {
+      "A": "10 yil",
+      "B": "8 yil",
+      "C": "3yil",
+      "D": "5 yil"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1025,
+    "savol": "Ubaydullaxon II tomonidan pul islohoti nechanchi yilda amalga oshirildi?",
+    "variantlar": {
+      "A": "1708-yilda",
+      "B": "1706-yilda",
+      "C": "1709-yilda",
+      "D": "1711-yilda"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1026,
+    "savol": "Ulug’bek mo’g’ullar ustidan g’alaba qozonishi natijasida nefritdan nima yasattiriladi?",
+    "variantlar": {
+      "A": "Amir Temur maqbarasi uchun qabr toshi",
+      "B": "Toshlavx",
+      "C": "ziyofatlar uchun qadah",
+      "D": "taxt kursi - Ko’ktosh"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1027,
+    "savol": "1718-yilda Irtish daryosi bo’yida qaysi shaharga asos solindi?",
+    "variantlar": {
+      "A": "Semipolotinsk",
+      "B": "Orsk",
+      "C": "Orenburg",
+      "D": "Moskva"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1028,
+    "savol": "“Vabo isyoni” boshlanishi davrida Toshkentning Eski shahrida oqsoqol kim edi?",
+    "variantlar": {
+      "A": "Inog’omxo’ja Umriyoxo’jayev",
+      "B": "Muhammad Yoqub",
+      "C": "Mirkarimboy",
+      "D": "Putinsev"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1029,
+    "savol": "Kazarma so’zi qaysi tildan olingan va qanday ma’noni anglatadi?",
+    "variantlar": {
+      "A": "italyancha-uycha",
+      "B": "fransuzcha-askarlar to’planadigan joy",
+      "C": "inglizcha-bino",
+      "D": "lotincha-harbiy ish"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1030,
+    "savol": "Yunon -makedonlarga qarshi kurash olib brogan xalq qaxramoni kim/",
+    "variantlar": {
+      "A": "Spitamen",
+      "B": "Abro’y",
+      "C": "Shiroq",
+      "D": "To’maris"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1031,
+    "savol": "Qo’qon xonligida birinchi bo’lib pul zarb ettirgan xukumdor kim?",
+    "variantlar": {
+      "A": "Norbo’tabiy",
+      "B": "Olimxon",
+      "C": "Erdonabiy",
+      "D": "Umarxon"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1032,
+    "savol": "O’rta asrlarda o’lkamizdagi qaysi viloyat “vadoriy” nomli matosi bilan mashxur bo’lgan?",
+    "variantlar": {
+      "A": "Samarqand",
+      "B": "Buxoro",
+      "C": "Toshkent",
+      "D": "Farg’ona"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1033,
+    "savol": "Ilk o’rta asrlarda qaysi o’lka Xuttal, Badaxshon, Termiz, Qunduz kabi 27 ta tog’ va tog’oldi viloyatlardan iborat bo’lgan?",
+    "variantlar": {
+      "A": "Toxariston",
+      "B": "farg’ona",
+      "C": "So’g’d",
+      "D": "Eloq"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1034,
+    "savol": "Mavlono Baqo………..edi",
+    "variantlar": {
+      "A": "jarroh",
+      "B": "astronom",
+      "C": "biolog",
+      "D": "mudarris"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1035,
+    "savol": ".«Hayvonotnoma» asari muallifni aniqlang.",
+    "variantlar": {
+      "A": "Sayido Nasafiy",
+      "B": "Bedil",
+      "C": "Turdi Farog`iy",
+      "D": "Abdurhmon Tole"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1036,
+    "savol": "Sulton Husayn bilan Alisher Navoiy necha yil davomida boshqa-boshqa shaharlarda yashaganlar?",
+    "variantlar": {
+      "A": "12 yil",
+      "B": "10 yil",
+      "C": "14 yil",
+      "D": "16 yil"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1037,
+    "savol": "Quyidagi yozma manbalarning eng qadimiysini aniqlang.",
+    "variantlar": {
+      "A": "Avesto",
+      "B": "Bexiston",
+      "C": "Geradot “Tarix” asari",
+      "D": "Strabonning “Geografiya” asari"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1038,
+    "savol": "“U amirlik qalamini  kambag’allik kiyimi bilan bezadi. Jahon bog’idan dushmanlik  va yomonlikni tomiri bilan sug’urib tashladi va adolat nihollarini o’tqazdi.” Amir Shohmurod faoliyati haqidagi ushbu gaplar qaysi olimga tegishli?",
+    "variantlar": {
+      "A": "Ahmad Donish",
+      "B": "Mir Masum Olamiyon",
+      "C": "Mushrif Isfarangiy",
+      "D": "Muhammad Rizo Oxund"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1039,
+    "savol": "Ulug’bek rasadxonasining balandligi necha metr edi?",
+    "variantlar": {
+      "A": "31 metr.",
+      "B": "30 metr.",
+      "C": "33metr.",
+      "D": "32 metr."
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1040,
+    "savol": "Zamonbobo yodgorligi qaysi viloyatda joylashgan?",
+    "variantlar": {
+      "A": "Buxoro",
+      "B": "Xorazm",
+      "C": "Samarqand",
+      "D": "Farg’ona"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1041,
+    "savol": "Zardushtiylik dini bo’yicha quyosh va yorug’lik xudosi berilgan javobni toping",
+    "variantlar": {
+      "A": "Axuramazda",
+      "B": "Mitra",
+      "C": "Anahita",
+      "D": "Axriman"
+    },
+    "togri": "B"
+  },
+  {
+    "id": 1042,
+    "savol": "Amir Temur hukmronligi davrida qaysi davlatdan Klavixo boshchiligida elchilar kelgan?",
+    "variantlar": {
+      "A": "Fransiya",
+      "B": "Ispaniya",
+      "C": "Angliya",
+      "D": "Portugaliya"
+    },
+    "togri": "B"
+  },
+  {
+    "id": 1043,
+    "savol": "Quyidagi qaysi olim “Ikkinchi muallim”,”Sharq arastusi” deb ulug’langan?",
+    "variantlar": {
+      "A": "Beruniy",
+      "B": "Xorazmiy",
+      "C": "Farg’oniy",
+      "D": "Forobiy"
+    },
+    "togri": "D"
+  },
+  {
+    "id": 1044,
+    "savol": "XVI asrda oydagi kraterlardan biri kimning nomiga qo’yilgan?",
+    "variantlar": {
+      "A": "Xorazmiy",
+      "B": "Farg’oniy",
+      "C": "Beruniy",
+      "D": "Ibn Sino"
+    },
+    "togri": "B"
+  },
+  {
+    "id": 1045,
+    "savol": "Buxoro amirligida ta’lim sohasida islohot o’tkazgan hukmdorni toping",
+    "variantlar": {
+      "A": "Amir Haydar",
+      "B": "Amir Shohmurod",
+      "C": "Amir Nasrullo",
+      "D": "Muhammad Rahimbiy"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1046,
+    "savol": "Buxoro amirligida bog’lar va polizlardan olingan soliqni toping",
+    "variantlar": {
+      "A": "zakot",
+      "B": "begor",
+      "C": "tanobona",
+      "D": "to’la"
+    },
+    "togri": "C"
+  },
+  {
+    "id": 1047,
+    "savol": "1613-yilda qozoqlardan Toshkentni tortib olgan ashtarxoniy hukmdroni toping",
+    "variantlar": {
+      "A": "Nodirmuhammadxon",
+      "B": "Imomqulixon",
+      "C": "Ubaydullaxon II",
+      "D": "Valimuhammadxon"
+    },
+    "togri": "B"
+  },
+  {
+    "id": 1048,
+    "savol": "Butun turkiy xalqlar o‘rtasida yoyilgan jadidchilik harakatining asochisi kim?",
+    "variantlar": {
+      "A": "Munavvar Qori",
+      "B": "Ahmad Donish",
+      "C": "Ismoil G‘aspirali",
+      "D": "Mahmudxo‘ja Behbudiy"
+    },
+    "togri": "C"
+  },
+  {
+    "id": 1049,
+    "savol": "XIX asr ikkinchi yarmida butun qoraqalpoq urug’larini boshqarish,soliqlarni undirish,harbiy xizmatni o’tash majburiyatlariga doir ishlarni bajarish uchun xiva xonligidan qaysi lavozim tayinlandi?",
+    "variantlar": {
+      "A": "beklarbegi",
+      "B": "otaliq",
+      "C": "biy",
+      "D": "qushbegi"
+    },
+    "togri": "A"
+  },
+  {
+    "id": 1050,
+    "savol": "Tarixda «Vabo isyoni» (yoki «Toshotar voqeasi») deb nom olgan qo'zg'olon qachon boshlandi.",
+    "variantlar": {
+      "A": "1891-yil",
+      "B": "1893-yil",
+      "C": "1889-yil",
+      "D": "1892-yil"
+    },
+    "togri": "D"
+  },
+  {
+    "id": 1051,
+    "savol": "O’zbekiston poytaxti qachon Toshkent shahriga ko’chirildi?",
+    "variantlar": {
+      "A": "1924-yilda",
+      "B": "1928-yilda",
+      "C": "1929-yilda",
+      "D": "1930-yilda"
+    },
+    "togri": "D"
+  },
+  {
+    "id": 1052,
+    "savol": "Qoraqalpog’iston ASSR nechanchi yildan boshlab O’zSSR tarkibiga kiritildi?",
+    "variantlar": {
+      "A": "1932-yil 15 sentabr",
+      "B": "1935 yil 5 may",
+      "C": "1940-yil 6 yanvar",
+      "D": "1936 yil 5-dekabr"
+    },
+    "togri": "D"
+  },
+  {
+    "id": 1053,
+    "savol": "Xiva va Buxoro shaharlarining 2500 yillik yubeleyi qachon o’tkazilgan?",
+    "variantlar": {
+      "A": "1995-yil",
+      "B": "1997-yil",
+      "C": "2000-yil",
+      "D": "1998-yil"
+    },
+    "togri": "B"
+  },
+  {
+    "id": 1054,
+    "savol": "O’zbekiston respublikasi ikki palatali Oliy Majlisida jami qancha deputat bor?",
+    "variantlar": {
+      "A": "170",
+      "B": "220",
+      "C": "250",
+      "D": "300"
+    },
+    "togri": "C"
+  }
+]
